@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Our Team | Editkaro.in</title>
+  <meta name="description" content="Meet the creative minds at Editkaro.in — award-winning video editors, colorists, and content strategists." />
+  <link rel="canonical" href="https://editkaro.in/team.html" />
+  <meta name="theme-color" content="#060810" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <link rel="stylesheet" href="style.css" />
+  <style>
+    .team-hero {
+      min-height: 60vh;
+      display: flex;
+      align-items: center;
+      padding-top: 80px;
+      position: relative;
+      overflow: hidden;
+    }
+    .team-hero-bg {
+      position: absolute;
+      inset: 0;
+      background: radial-gradient(ellipse 60% 60% at 50% 40%, rgba(0,229,255,.05) 0%, transparent 70%);
+    }
+    .team-hero-content {
+      position: relative;
+      z-index: 1;
+      text-align: center;
+    }
+    .team-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 32px;
+      margin-top: 60px;
+    }
+    .team-member {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      overflow: hidden;
+      text-align: center;
+      transition: transform .3s, border-color .3s, box-shadow .3s;
+      animation: fadeIn .6s ease both;
+    }
+    .team-member:hover {
+      transform: translateY(-8px);
+      border-color: var(--accent);
+      box-shadow: 0 20px 50px rgba(0,229,255,.15);
+    }
+    .team-avatar {
+      width: 100%;
+      aspect-ratio: 1;
+      background: linear-gradient(135deg, rgba(0,229,255,.1), rgba(100,200,255,.1));
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 4rem;
+      color: var(--accent);
+    }
+    .team-info {
+      padding: 28px 24px;
+    }
+    .team-name {
+      font-family: var(--font-display);
+      font-size: 1.1rem;
+      font-weight: 700;
+      margin-bottom: 6px;
+    }
+    .team-role {
+      color: var(--accent);
+      font-size: .85rem;
+      font-weight: 600;
+      margin-bottom: 12px;
+      letter-spacing: .05em;
+    }
+    .team-bio {
+      color: var(--text-muted);
+      font-size: .85rem;
+      line-height: 1.5;
+      margin-bottom: 16px;
+    }
+    .team-socials {
+      display: flex;
+      gap: 8px;
+      justify-content: center;
+    }
+    .team-social {
+      width: 36px;
+      height: 36px;
+      border-radius: 50%;
+      background: var(--accent-dim);
+      border: 1px solid rgba(0,229,255,.2);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--accent);
+      text-decoration: none;
+      font-size: .9rem;
+      transition: background .2s, border-color .2s;
+    }
+    .team-social:hover {
+      background: var(--accent);
+      color: #000;
+      border-color: var(--accent);
+    }
+    @media (max-width: 640px) {
+      .team-grid {
+        grid-template-columns: 1fr;
+        gap: 24px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+<nav id="navbar">
+  <div class="container">
+    <div class="nav-inner">
+      <a class="logo" href="index.html">Edit<span>karo</span>.in</a>
+      <ul class="nav-links">
+        <li><a href="index.html#portfolio">Work</a></li>
+        <li><a href="index.html#services">Services</a></li>
+        <li><a href="index.html#process">Process</a></li>
+        <li><a href="index.html#testimonials">Clients</a></li>
+        <li><a href="index.html#contact">Contact</a></li>
+        <li><a href="team.html">Team</a></li>
+      </ul>
+      <a class="nav-cta" href="index.html#contact">Get a Quote</a>
+      <div class="hamburger" id="hamburger">
+        <span></span><span></span><span></span>
+      </div>
+    </div>
+  </div>
+  <div class="mobile-menu" id="mobile-menu">
+    <a href="index.html#portfolio" onclick="closeMobile()">Work</a>
+    <a href="index.html#services" onclick="closeMobile()">Services</a>
+    <a href="index.html#process" onclick="closeMobile()">Process</a>
+    <a href="index.html#testimonials" onclick="closeMobile()">Clients</a>
+    <a href="index.html#contact" onclick="closeMobile()">Contact</a>
+    <a href="team.html" onclick="closeMobile()">Team</a>
+  </div>
+</nav>
+
+<section class="team-hero">
+  <div class="team-hero-bg"></div>
+  <div class="container team-hero-content reveal">
+    <span class="section-label">Meet the Crew</span>
+    <h1 class="section-title">The Creative<br><span class="accent">Powerhouse</span></h1>
+    <p class="section-sub" style="margin-top: 16px;">A diverse team of award-winning editors, designers, and storytellers.</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="team-grid">
+      <div class="team-member reveal">
+        <div class="team-avatar">👨‍💻</div>
+        <div class="team-info">
+          <div class="team-name">Aditya Kapoor</div>
+          <div class="team-role">Creative Director & Lead Editor</div>
+          <div class="team-bio">15+ years of video storytelling across YouTube, ads, and streaming. Obsessed with pacing and visual narrative.</div>
+          <div class="team-socials">
+            <a href="#" class="team-social" title="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+            <a href="#" class="team-social" title="Instagram"><i class="fa-brands fa-instagram"></i></a>
+          </div>
+        </div>
+      </div>
+
+      <div class="team-member reveal" style="transition-delay: .1s">
+        <div class="team-avatar">👩‍🎨</div>
+        <div class="team-info">
+          <div class="team-name">Priya Sharma</div>
+          <div class="team-role">Color Grading & VFX Specialist</div>
+          <div class="team-bio">Certified DaVinci colorist. Transforms footage into cinematic masterpieces with color science and mood.</div>
+          <div class="team-socials">
+            <a href="#" class="team-social" title="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+            <a href="#" class="team-social" title="Instagram"><i class="fa-brands fa-instagram"></i></a>
+          </div>
+        </div>
+      </div>
+
+      <div class="team-member reveal" style="transition-delay: .2s">
+        <div class="team-avatar">👨‍🎬</div>
+        <div class="team-info">
+          <div class="team-name">Rohit Verma</div>
+          <div class="team-role">Content Strategist</div>
+          <div class="team-bio">Data-driven creativity. 3M+ views across client channels. Specializes in platform optimization and audience psychology.</div>
+          <div class="team-socials">
+            <a href="#" class="team-social" title="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+            <a href="#" class="team-social" title="Instagram"><i class="fa-brands fa-instagram"></i></a>
+          </div>
+        </div>
+      </div>
+
+      <div class="team-member reveal" style="transition-delay: .3s">
+        <div class="team-avatar">👩‍💼</div>
+        <div class="team-info">
+          <div class="team-name">Nisha Patel</div>
+          <div class="team-role">Motion Graphics Designer</div>
+          <div class="team-bio">Creates stunning lower thirds, titles, and animations. Adobe Master. Brings brands to life through movement.</div>
+          <div class="team-socials">
+            <a href="#" class="team-social" title="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+            <a href="#" class="team-social" title="Instagram"><i class="fa-brands fa-instagram"></i></a>
+          </div>
+        </div>
+      </div>
+
+      <div class="team-member reveal" style="transition-delay: .4s">
+        <div class="team-avatar">👨‍💻</div>
+        <div class="team-info">
+          <div class="team-name">Arjun Singh</div>
+          <div class="team-role">Sound Design & Audio Post</div>
+          <div class="team-bio">Award-winning audio engineer. Elevates videos with perfect sound design, mixing, and music selection.</div>
+          <div class="team-socials">
+            <a href="#" class="team-social" title="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+            <a href="#" class="team-social" title="Instagram"><i class="fa-brands fa-instagram"></i></a>
+          </div>
+        </div>
+      </div>
+
+      <div class="team-member reveal" style="transition-delay: .5s">
+        <div class="team-avatar">👩‍🔧</div>
+        <div class="team-info">
+          <div class="team-name">Mira Gupta</div>
+          <div class="team-role">Project Manager & Client Liaison</div>
+          <div class="team-bio">Ensures every project runs like clockwork. 100% on-time delivery. Your single point of contact for all updates.</div>
+          <div class="team-socials">
+            <a href="#" class="team-social" title="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+            <a href="#" class="team-social" title="Instagram"><i class="fa-brands fa-instagram"></i></a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="contact" class="section">
+  <div class="container">
+    <div class="reveal">
+      <span class="section-label">Get in Touch</span>
+      <h2 class="section-title">Ready to Work<br>With Us?<span class="accent"></span></h2>
+      <div style="text-align:center">
+        <a class="contact-email" href="mailto:editkaro.in@gmail.com">
+          <i class="fa-solid fa-envelope"></i> editkaro.in@gmail.com
+        </a>
+      </div>
+      <div class="social-links">
+        <a class="social-link" href="https://instagram.com/editkaro.in" target="_blank"><i class="fa-brands fa-instagram"></i></a>
+        <a class="social-link" href="https://youtube.com/@editkaroin" target="_blank"><i class="fa-brands fa-youtube"></i></a>
+        <a class="social-link" href="https://wa.me/919999999999" target="_blank"><i class="fa-brands fa-whatsapp"></i></a>
+        <a class="social-link" href="https://twitter.com/editkaroin" target="_blank"><i class="fa-brands fa-x-twitter"></i></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    <div class="footer-inner">
+      <a class="logo" href="index.html">Edit<span>karo</span>.in</a>
+      <span class="footer-copy">&copy; 2024 Editkaro.in &mdash; All rights reserved.</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+  /* ── Navbar scroll ── */
+  const navbar = document.getElementById('navbar');
+  window.addEventListener('scroll', () => {
+    navbar.classList.toggle('scrolled', window.scrollY > 40);
+  });
+
+  /* ── Mobile menu ── */
+  const hamburger = document.getElementById('hamburger');
+  const mobileMenu = document.getElementById('mobile-menu');
+  hamburger.addEventListener('click', () => mobileMenu.classList.toggle('open'));
+
+  function closeMobile() {
+    mobileMenu.classList.remove('open');
+  }
+
+  /* ── Scroll reveal ── */
+  const revealObserver = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('visible');
+        revealObserver.unobserve(entry.target);
+      }
+    });
+  }, { threshold: 0.15 });
+
+  document.querySelectorAll('.reveal')
+    .forEach(el => revealObserver.observe(el));
+</script>
+</body>
+</html>

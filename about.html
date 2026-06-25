@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>About Us | Editkaro.in</title>
+  <meta name="description" content="Learn the story of Editkaro.in — a premium video editing agency transforming content for brands and creators." />
+  <link rel="canonical" href="https://editkaro.in/about.html" />
+  <meta name="theme-color" content="#060810" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <link rel="stylesheet" href="style.css" />
+  <style>
+    .about-hero {
+      min-height: 70vh;
+      display: flex;
+      align-items: center;
+      padding-top: 80px;
+      position: relative;
+      overflow: hidden;
+    }
+    .about-hero-bg {
+      position: absolute;
+      inset: 0;
+      background: radial-gradient(ellipse 70% 70% at 50% 40%, rgba(0,229,255,.08) 0%, transparent 70%);
+    }
+    .about-hero-content {
+      position: relative;
+      z-index: 1;
+      text-align: center;
+    }
+    .about-content {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 60px;
+      align-items: center;
+      margin: 80px 0;
+    }
+    .about-text h2 {
+      font-family: var(--font-display);
+      font-size: 2rem;
+      font-weight: 700;
+      margin-bottom: 20px;
+      line-height: 1.2;
+    }
+    .about-text h2 .accent {
+      color: var(--accent);
+    }
+    .about-text p {
+      color: var(--text-muted);
+      font-size: 1rem;
+      line-height: 1.8;
+      margin-bottom: 16px;
+    }
+    .about-highlight {
+      background: var(--accent-dim);
+      border-left: 4px solid var(--accent);
+      padding: 20px 24px;
+      border-radius: 8px;
+      margin: 32px 0;
+    }
+    .about-highlight p {
+      color: var(--text-primary);
+      font-style: italic;
+      margin: 0;
+    }
+    .values-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 32px;
+      margin: 60px 0;
+    }
+    .value-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 32px 28px;
+      text-align: center;
+      transition: border-color .3s, transform .3s;
+      animation: fadeIn .6s ease both;
+    }
+    .value-card:hover {
+      border-color: var(--accent);
+      transform: translateY(-4px);
+    }
+    .value-icon {
+      font-size: 2.5rem;
+      margin-bottom: 16px;
+    }
+    .value-title {
+      font-family: var(--font-display);
+      font-size: 1.1rem;
+      font-weight: 700;
+      margin-bottom: 12px;
+    }
+    .value-desc {
+      color: var(--text-muted);
+      font-size: .9rem;
+      line-height: 1.6;
+    }
+    .about-stats {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 24px;
+      margin: 60px 0;
+    }
+    .about-stat {
+      text-align: center;
+      padding: 32px;
+      background: var(--bg-card);
+      border-radius: var(--radius);
+      border: 1px solid var(--border);
+    }
+    .about-stat-num {
+      font-family: var(--font-display);
+      font-size: 2.5rem;
+      font-weight: 800;
+      color: var(--accent);
+      line-height: 1;
+      margin-bottom: 8px;
+    }
+    .about-stat-label {
+      color: var(--text-muted);
+      font-size: .9rem;
+    }
+    @media (max-width: 900px) {
+      .about-content {
+        grid-template-columns: 1fr;
+        gap: 40px;
+      }
+    }
+    @media (max-width: 640px) {
+      .about-stats {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+
+<nav id="navbar">
+  <div class="container">
+    <div class="nav-inner">
+      <a class="logo" href="index.html">Edit<span>karo</span>.in</a>
+      <ul class="nav-links">
+        <li><a href="index.html#portfolio">Work</a></li>
+        <li><a href="index.html#services">Services</a></li>
+        <li><a href="index.html#process">Process</a></li>
+        <li><a href="index.html#testimonials">Clients</a></li>
+        <li><a href="index.html#contact">Contact</a></li>
+        <li><a href="team.html">Team</a></li>
+      </ul>
+      <a class="nav-cta" href="index.html#contact">Get a Quote</a>
+      <div class="hamburger" id="hamburger">
+        <span></span><span></span><span></span>
+      </div>
+    </div>
+  </div>
+  <div class="mobile-menu" id="mobile-menu">
+    <a href="index.html#portfolio" onclick="closeMobile()">Work</a>
+    <a href="index.html#services" onclick="closeMobile()">Services</a>
+    <a href="index.html#process" onclick="closeMobile()">Process</a>
+    <a href="index.html#testimonials" onclick="closeMobile()">Clients</a>
+    <a href="index.html#contact" onclick="closeMobile()">Contact</a>
+    <a href="team.html" onclick="closeMobile()">Team</a>
+  </div>
+</nav>
+
+<section class="about-hero">
+  <div class="about-hero-bg"></div>
+  <div class="container about-hero-content reveal">
+    <span class="section-label">Our Story</span>
+    <h1 class="section-title">We Make Content<br><span class="accent">That Sticks</span></h1>
+    <p class="section-sub" style="margin-top: 16px;">Since 2019, we've been turning raw footage into viral moments for brands and creators worldwide.</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="about-content reveal">
+      <div class="about-text">
+        <h2>Our <span class="accent">Mission</span></h2>
+        <p>
+          We empower creators and brands to tell their stories with uncompromising quality and authentic voice. Every frame matters. Every edit counts. We don't just cut videos—we craft experiences that captivate, inspire, and convert.
+        </p>
+        <p>
+          In a world of endless content, we're the editors who understand what makes video truly resonate. We obsess over pacing, timing, color psychology, and audience retention. Because great video editing isn't about flashy effects—it's about clarity, emotion, and impact.
+        </p>
+        <div class="about-highlight">
+          <p>"We transform content chaos into creative gold. Raw footage to viral storytelling."</p>
+        </div>
+      </div>
+      <div class="about-text">
+        <h2>Our <span class="accent">Vision</span></h2>
+        <p>
+          To become the go-to creative studio for ambitious creators and forward-thinking brands. We want to be known not just for technical excellence, but for storytelling innovation that drives real business results.
+        </p>
+        <p>
+          We're building a world where premium video content is accessible to everyone—where budget doesn't limit vision, and where every creator can produce work that rivals Hollywood studios. We see video editing as an art form, and we're here to democratize that craft.
+        </p>
+        <div class="about-highlight">
+          <p>"Quality content shouldn't require a Hollywood budget. We're changing that narrative."</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="about-stats reveal">
+      <div class="about-stat">
+        <div class="about-stat-num">2019</div>
+        <div class="about-stat-label">Founded</div>
+      </div>
+      <div class="about-stat">
+        <div class="about-stat-num">320+</div>
+        <div class="about-stat-label">Clients Served</div>
+      </div>
+      <div class="about-stat">
+        <div class="about-stat-num">850M+</div>
+        <div class="about-stat-label">Views Generated</div>
+      </div>
+    </div>
+
+    <div style="text-align: center; margin: 60px 0;">
+      <h2 class="section-title reveal">Our <span class="accent">Values</span></h2>
+    </div>
+
+    <div class="values-grid">
+      <div class="value-card reveal">
+        <div class="value-icon">⚡</div>
+        <div class="value-title">Excellence</div>
+        <div class="value-desc">We never compromise on quality. Every edit is a masterpiece in progress.</div>
+      </div>
+      <div class="value-card reveal" style="transition-delay: .1s">
+        <div class="value-icon">🎯</div>
+        <div class="value-title">Results-Driven</div>
+        <div class="value-desc">We edit for views, clicks, and conversions. Metrics matter.</div>
+      </div>
+      <div class="value-card reveal" style="transition-delay: .2s">
+        <div class="value-icon">🤝</div>
+        <div class="value-title">Collaboration</div>
+        <div class="value-desc">Your vision is our blueprint. We work WITH you, not for you.</div>
+      </div>
+      <div class="value-card reveal" style="transition-delay: .3s">
+        <div class="value-icon">🚀</div>
+        <div class="value-title">Innovation</div>
+        <div class="value-desc">We stay ahead of trends and push creative boundaries daily.</div>
+      </div>
+      <div class="value-card reveal" style="transition-delay: .4s">
+        <div class="value-icon">💯</div>
+        <div class="value-title">Reliability</div>
+        <div class="value-desc">On-time delivery, every time. We respect your deadlines as sacred.</div>
+      </div>
+      <div class="value-card reveal" style="transition-delay: .5s">
+        <div class="value-icon">💡</div>
+        <div class="value-title">Creativity</div>
+        <div class="value-desc">We think differently. Every project is an opportunity to break norms.</div>
+      </div>
+    </div>
+
+    <div class="about-highlight reveal" style="margin-top: 80px; text-align: center;">
+      <h3 style="color: var(--text-primary); margin-bottom: 16px; font-size: 1.2rem;">Ready to transform your content?</h3>
+      <p style="margin: 0;">Let's collaborate and create something truly unforgettable together.</p>
+      <a href="index.html#contact" class="btn-primary" style="display: inline-block; margin-top: 20px;">Start Your Project</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    <div class="footer-inner">
+      <a class="logo" href="index.html">Edit<span>karo</span>.in</a>
+      <span class="footer-copy">&copy; 2024 Editkaro.in &mdash; All rights reserved.</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+  /* ── Navbar scroll ── */
+  const navbar = document.getElementById('navbar');
+  window.addEventListener('scroll', () => {
+    navbar.classList.toggle('scrolled', window.scrollY > 40);
+  });
+
+  /* ── Mobile menu ── */
+  const hamburger = document.getElementById('hamburger');
+  const mobileMenu = document.getElementById('mobile-menu');
+  hamburger.addEventListener('click', () => mobileMenu.classList.toggle('open'));
+
+  function closeMobile() {
+    mobileMenu.classList.remove('open');
+  }
+
+  /* ── Scroll reveal ── */
+  const revealObserver = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('visible');
+        revealObserver.unobserve(entry.target);
+      }
+    });
+  }, { threshold: 0.15 });
+
+  document.querySelectorAll('.reveal')
+    .forEach(el => revealObserver.observe(el));
+</script>
+</body>
+</html>
